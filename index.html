@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>أباذر | المبرمج الملكي 10</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;900&family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+    <!-- Libraries -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <div class="background-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <!-- Premium Nav -->
+    <nav class="glass-nav">
+        <div class="nav-content">
+            <div class="logo">أباذر<span class="pulse-dot">.</span></div>
+            <div class="nav-links">
+                <a href="#hero" class="nav-link-item">الرئيسية</a>
+                <a href="#games" class="nav-link-item">الألعاب (10)</a>
+                <a href="#skills" class="nav-link-item">المهارات</a>
+                <a href="#contact" class="nav-link-item">تواصل</a>
+            </div>
+            <div class="nav-cta">
+                <button class="btn btn-small btn-glass" onclick="scrollToSection('contact')">تواصل فوري</button>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Ultimate Hero -->
+        <section id="hero" class="hero-section">
+            <div class="hero-content">
+                <div class="premium-badge glass">
+                    <i data-lucide="crown" class="gold-icon"></i>
+                    <span>المبرمج الأسطوري أباذر البحراني</span>
+                </div>
+                <h1 class="main-title">تحف رقمية <span class="gradient-text">بأداء جبار</span></h1>
+                <p class="hero-subtitle">أهلاً بك في عالم البرمجة الفاخرة. هنا نصنع المستقبل بـ 10 ألعاب وتطبيقات مذهلة.</p>
+                <div class="hero-actions">
+                    <button class="btn btn-primary" onclick="scrollToSection('games')">
+                        <i data-lucide="play-circle"></i>
+                        دخول صالة الألعاب
+                    </button>
+                    <button class="btn btn-glass" onclick="scrollToSection('skills')">
+                        <i data-lucide="layout"></i>
+                        المعرض التقني
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Games Grid - 10 Games -->
+        <section id="games" class="section">
+            <div class="section-header">
+                <span class="sub-header">مركز الإبداع</span>
+                <h2 class="section-title">مجموعة <span class="gradient-text">10 ألعاب</span> ملكية</h2>
+            </div>
+            
+            <div class="games-grid">
+                <!-- 1-8 logic already established -->
+                <div class="game-card" onclick="openGame('memory')">
+                    <div class="game-icon-box blue"><i data-lucide="brain"></i></div>
+                    <h3>الذاكرة الماسية</h3>
+                    <p>اختبار الذكاء البصري</p>
+                </div>
+                <div class="game-card" onclick="openGame('snake')">
+                    <div class="game-icon-box pink"><i data-lucide="zap"></i></div>
+                    <h3>ثعبان النيون</h3>
+                    <p>سرعة جنونية وألوان حية</p>
+                </div>
+                <div class="game-card" onclick="openGame('tictactoe')">
+                    <div class="game-icon-box gold"><i data-lucide="bot"></i></div>
+                    <h3>ذكاء أباذر (AI)</h3>
+                    <p>تحدي الذكاء الاصطناعي</p>
+                </div>
+                <div class="game-card" onclick="openGame('whack')">
+                    <div class="game-icon-box green"><i data-lucide="target"></i></div>
+                    <h3>صياد السايبر</h3>
+                    <p>سرعة رد الفعل</p>
+                </div>
+                <div class="game-card" onclick="openGame('rps')">
+                    <div class="game-icon-box purple"><i data-lucide="fingerprint"></i></div>
+                    <h3>التحدي الثلاثي</h3>
+                    <p>حجر ورقة مقص مطورة</p>
+                </div>
+                <div class="game-card" onclick="openGame('piano')">
+                    <div class="game-icon-box orange"><i data-lucide="music"></i></div>
+                    <h3>بيانو النجوم</h3>
+                    <p>لعبة الإيقاع الفخمة</p>
+                </div>
+                <div class="game-card" onclick="openGame('codeninja')">
+                    <div class="game-icon-box cyan"><i data-lucide="terminal"></i></div>
+                    <h3>نينجا الأكواد</h3>
+                    <p>سرعة الكتابة للمبرمحين</p>
+                </div>
+                <div class="game-card" onclick="openGame('skyrunner')">
+                    <div class="game-icon-box red"><i data-lucide="rocket"></i></div>
+                    <h3>مغامرة أباذر</h3>
+                    <p>طيران لا نهائي فائق</p>
+                </div>
+                <!-- 9-10 NEW GAMES -->
+                <div class="game-card" onclick="openGame('gravity')">
+                    <div class="game-icon-box blue"><i data-lucide="arrow-up-circle"></i></div>
+                    <h3>قفزة الفيزياء</h3>
+                    <p>تحدي الجاذبية والمخاطر</p>
+                </div>
+                <div class="game-card" onclick="openGame('color')">
+                    <div class="game-icon-box pink"><i data-lucide="palette"></i></div>
+                    <h3>تطابق الألوان</h3>
+                    <p>اختبار التركيز فائق السرعة</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Technical Excellence -->
+        <section id="skills" class="section">
+            <div class="section-header">
+                <h2 class="section-title">لماذا تختار <span class="gradient-text">أباذر البحراني</span>؟</h2>
+            </div>
+            <div class="skills-grid-mega">
+                <div class="skill-mega-card glass">
+                    <div class="mega-icon"><i data-lucide="shield-check"></i></div>
+                    <h4>أمان مطلق</h4>
+                    <p>بناء أنظمة برمجية بمستويات حماية بنكية.</p>
+                </div>
+                <div class="skill-mega-card glass">
+                    <div class="mega-icon"><i data-lucide="rocket"></i></div>
+                    <h4>أداء صاروخي</h4>
+                    <p>تطبيقات سريعة جداً بفضل الكود المحسن.</p>
+                </div>
+                <div class="skill-mega-card glass">
+                    <div class="mega-icon"><i data-lucide="monitor-smartphone"></i></div>
+                    <h4>واجهات ملكية</h4>
+                    <p>تصاميم تجذب العملاء وتزيد من مبيعاتك.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section contact-section">
+            <div class="contact-card glass">
+                <h2>جاهز لبدء <span class="gradient-text">مشروعك القادم</span>؟</h2>
+                <p>تواصل مع المبرمج أباذر الآن واحصل على عمل احترافي.</p>
+                <div class="contact-links">
+                    <a href="mailto:abaather@example.com" class="btn btn-primary">ارسل ايميل</a>
+                    <a href="https://wa.me/yournumber" class="btn btn-glass">واتساب مباشر</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer-ultra">
+        <div class="footer-wrap">
+            <div class="footer-brand">
+                <div class="logo">أباذر<span>.</span></div>
+                <p>صناعة المستقبل البرمجي بأيدٍ عربية مبدعة.</p>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 جميع الحقوق محفوظة للمبرمج أباذر البحراني</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Universal Game Interface -->
+    <div id="game-overlay" class="game-overlay-v3">
+        <div class="modal-mega glass">
+            <div class="modal-nav">
+                <h1 id="modal-game-title">اسم اللعبة</h1>
+                <button class="close-btn-mega" onclick="closeGame()"><i data-lucide="x-circle"></i></button>
+            </div>
+            <div id="game-stage" class="game-stage-v3">
+                <!-- Dynamic Game Content -->
+            </div>
+            <div style="text-align:center; padding:1rem; opacity:0.5;">برمجة: أباذر البحراني</div>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+    <script>
+        lucide.createIcons();
+        function scrollToSection(id) {
+            document.getElementById(id).scrollIntoView({ behavior: 'smooth' });
+        }
+    </script>
+</body>
+</html>
